@@ -26,6 +26,7 @@ result = merge(dict1, dict2)
 print("Merged Dictionary:", result)
 
 ## Output
+
 <img width="578" height="120" alt="Screenshot 2026-12-19 221756" src="https://github.com/user-attachments/assets/1eaf0daa-4d59-4f10-baf7-838dee36eb81" />
 
 ## Result
